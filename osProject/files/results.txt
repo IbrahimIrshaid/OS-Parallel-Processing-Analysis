@@ -1,0 +1,77 @@
+
+Naive Approach - Filter: a - SubFilter: Europe
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.726074
+Total Profit: 101926743002.828751
+Time Elapsed: 0.789986
+
+MultiProcessing Approach - Filter: a - SubFilter: Europe - Number of Children: 2
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.722168
+Total Profit: 101926743002.829819
+Time Elapsed: 0.473211
+
+MultiProcessing Approach - Filter: a - SubFilter: Europe - Number of Children: 4
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.719604
+Total Profit: 101926743002.830185
+Time Elapsed: 0.330456
+
+MultiProcessing Approach - Filter: a - SubFilter: Europe - Number of Children: 8
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.719604
+Total Profit: 101926743002.830124
+Time Elapsed: 0.393510
+
+MultiProcessing Approach - Filter: a - SubFilter: Europe - Number of Children: 16
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.719299
+Total Profit: 101926743002.830078
+Time Elapsed: 0.372026
+
+MultiProcessing Approach - Filter: a - SubFilter: Europe - Number of Children: 20
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.720154
+Total Profit: 101926743002.829971
+Time Elapsed: 0.256187
+
+MultiThreading Approach - Filter: a - SubFilter: Europe - Number of Threads: 2
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.722168
+Total Profit: 101926743002.829819
+Time Elapsed: 0.418190
+
+MultiThreading Approach - Filter: a - SubFilter: Europe - Number of Threads: 4
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.719604
+Total Profit: 101926743002.830185
+Time Elapsed: 0.281511
+
+MultiThreading Approach - Filter: a - SubFilter: Europe - Number of Threads: 8
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.719604
+Total Profit: 101926743002.830124
+Time Elapsed: 0.345428
+
+MultiThreading Approach - Filter: a - SubFilter: Europe - Number of Threads: 16
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.719299
+Total Profit: 101926743002.830078
+Time Elapsed: 0.350459
+
+MultiThreading Approach - Filter: a - SubFilter: Europe - Number of Threads: 20
+Results:
+Final Total Orders: 259402
+Total Revenue: 345906274304.720154
+Total Profit: 101926743002.829971
+Time Elapsed: 0.281291
