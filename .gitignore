@@ -1,0 +1,6 @@
+# compiled binaries
+osProject/main
+osProject/naive
+osProject/mp
+osProject/mth
+*.o
